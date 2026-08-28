@@ -1,0 +1,7 @@
+{
+  "name": "Emila - Gestión de Pedidos",
+  "description": "Sistema de gestión de pedidos, componentes, clientes, inventario y agenda con control de roles para Floristería Emila.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  --color-brand-soft: #FBDAE3;
+  --color-brand-pink: #FAB2D7;
+  --color-primary: #8E315E;
+  --color-primary-hover: #7A294F;
+  --color-secondary: #65733D;
+  --color-background: #FFF7FA;
+  --color-surface: #FFFFFF;
+  --color-text-main: #3A2D33;
+  --color-text-muted: #6D5C64;
+  --color-danger: #9B2C2C;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  overflow-x: hidden;
+}
+
+h1, h2, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF7FA;
+}
+::-webkit-scrollbar-thumb {
+  background: #FAB2D7;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8E315E;
+}
